@@ -77,7 +77,7 @@ This copies the skill into `~/.claude/skills/borumi-video-editor` (it asks befor
    | `<MUSIC_LIBRARY>` | your licensed music tracks + `CREDITS.md` (see `references/music.md`) |
    | `<EXPORT_DIR>` | export folder |
    | `<MOTION_OUT>` | optional: finished motion-graphic clips + `manifest.md` from a separate motion-graphics session |
-3. Start a new Claude Code session in Borumi's AI workspace folder and say things like:
+3. Start a new Claude Code session in Borumi's AI workspace folder and **name the skill in your first message**: `/borumi-video-editor`, or "use the Borumi editor skill". Claude picks skills from their description, so a vague "edit my video" can skip it, and the whole session depends on it loading first (it reads Borumi's guides and your taste profile before touching the timeline). After that, say things like:
    - "Edit this video in Borumi. Start with a section map."
    - "Cut the intro, then do the filler pass."
    - "Switch to the screen whenever I say 'you can see' and highlight what I name."
