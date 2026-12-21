@@ -118,8 +118,23 @@ Vertical 9:16 reels for Instagram (first series: @getdollyyy, Dolly product reel
 | Rule | Why |
 |---|---|
 | **Title and icons above the head zone, eyes on the upper third, captions under the chin.** | Keeps the reading order top to bottom and clear of the subject. |
-| **Nothing under Instagram's own buttons** (right edge and bottom bar). | The app covers them. |
+| **Everything that matters sits inside the safe zone** (see the safe-zone table below). | Instagram draws its own buttons and text over the edges of every reel. |
 | **On-screen title on frame 1, a different title for each hook.** | The same body is reposted with new hooks. Frame 1 is what the feed shows. |
+
+#### Safe zone (dead areas at 1080×1920)
+
+Sizes are a starting point. *(tentative: confirm against a screenshot of a real reel on a phone, then fix the numbers here)*
+
+| Dead area | Where | Size (px) | What has to stay out |
+|---|---|---|---|
+| Top bar | full width, top edge | top 220 | titles, logos, the hook text |
+| Engagement column | right edge: likes, comments, share, save, audio | right 140, from y 900 to the bottom | logos, step badges, UI being highlighted, captions |
+| Caption and username bar | full width, bottom edge: username, follow, caption text, audio name | bottom 420 | captions, the "DOLLY" call to action, the comment UI graphic |
+| Comments sheet | bottom half when a viewer opens comments | lower 50% | nothing critical in the last 3 s, keep the keyword visible above y 960 too |
+
+- **Working area:** x 60 to 940, y 220 to 1500. Captions sit at the bottom of it (about y 1300 to 1500), above the caption bar.
+- **Frame-1 title** sits just below the top bar (y 240 to 520), so it is also inside the 4:5 crop the profile grid shows.
+- **Check every reel** with a transparent safe-zone overlay PNG on top of the export before posting. Anything important under a dead area gets moved, not shrunk.
 
 ### Visuals
 
