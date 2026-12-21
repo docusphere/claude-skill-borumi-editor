@@ -85,7 +85,7 @@ This copies the skill into `~/.claude/skills/borumi-video-editor` (it asks befor
 
 ## Make the taste profile yours
 
-`references/taste-rules.md` is my own profile as a worked example: sound levels, music, caption style, cut and filler rules, what goes on screen, each with the reason behind it. Keep what fits you and change the rest, or start from the blank `references/taste-rules.template.md`. Every time you approve or reject something during an edit, ask Claude to add a row with your reason. The reasons are what let it apply your taste to situations it hasn't seen.
+`references/taste-rules.md` has two parts: **long-form** (YouTube videos) and **short-form** (vertical reels and shorts, with Instagram's safe zone). It is my own profile as a worked example: sound levels, music, caption style, cut and filler rules, what goes on screen, each with the reason behind it. Keep what fits you and change the rest, or start from the blank `references/taste-rules.template.md`. Every time you approve or reject something during an edit, ask Claude to add a row with your reason. The reasons are what let it apply your taste to situations it hasn't seen.
 
 ## Limitations
 
