@@ -13,6 +13,10 @@
 
 These are the rules of the skill's author (Frank, Nillard Ltd), built from his feedback on two real edits in October 2026: an 11-minute talking-head video and a 22-minute screen-share tutorial. Each row records what he asked to change and why, or what he explicitly approved.
 
+The profile has two parts. **Use the long-form part for YouTube videos and the short-form part for vertical reels and shorts.** "Working with him" at the end applies to both.
+
+# Long-form (YouTube videos)
+
 ## 1. Sound design
 
 | Rule | Why |
@@ -92,9 +96,88 @@ These are the rules of the skill's author (Frank, Nillard Ltd), built from his f
 - House style: **Apple-clean** (light ground, Geist, one accent highlight, fade + rise + blur). On the tutorial a **sketch** style (cream tags, mono labels, drawn ink, orange accent) for tags and rings.
 - His real taste is **Vox paper collage**, used as an intro cold open; Apple-clean after. Build one sample beat first for anything new.
 
-## 7. Working with him
+# Short-form (reels and shorts)
+
+Vertical 9:16 reels for Instagram (first series: @getdollyyy, Dolly product reels, December 2026). When the project is a reel, use this part instead of the long-form part. Rules marked *(tentative)* have not been tested on a finished reel yet.
+
+## Format
+
+| Rule | Why |
+|---|---|
+| **Copy a proven reel format 1:1 and change only the content.** Match the source's level of polish. | Polished AI art on a crude format was rejected. The format is what is proven, not the art. |
+| **Canvas 1080×1920, 9:16.** Export vertical, not the 3840×2160 `best` preset. *(tentative: check that Borumi can set a vertical canvas through MCP, else set it in the app)* | Instagram reels are vertical. A 16:9 export gets letterboxed. |
+| **Length 45 to 60 s.** One hook, three steps, one call to action. | The model reels (@mr.pynk, Pozy, PlugKit) hit at 27 to 74 s with this skeleton. |
+| **Split screen:** screen recording on top, graphic or product UI below. | The format that works for tool demos. Cartoon or avatar only as an optional 2 s hook. |
+| **No face by default.** Ask before adding him. | Voiceover series by decision. |
+
+## Layout
+
+| Rule | Why |
+|---|---|
+| **Title and icons above the head zone, eyes on the upper third, captions under the chin.** | Keeps the reading order top to bottom and clear of the subject. |
+| **Everything that matters sits inside the safe zone** (see the safe-zone table below). | Instagram draws its own buttons and text over the edges of every reel. |
+| **On-screen title on frame 1, a different title for each hook.** | The same body is reposted with new hooks. Frame 1 is what the feed shows. |
+
+### Safe zone (dead areas at 1080×1920)
+
+Sizes are a starting point. *(tentative: confirm against a screenshot of a real reel on a phone, then fix the numbers here)*
+
+| Dead area | Where | Size (px) | What has to stay out |
+|---|---|---|---|
+| Top bar | full width, top edge | top 220 | titles, logos, the hook text |
+| Engagement column | right edge: likes, comments, share, save, audio | right 140, from y 900 to the bottom | logos, step badges, UI being highlighted, captions |
+| Caption and username bar | full width, bottom edge: username, follow, caption text, audio name | bottom 420 | captions, the "DOLLY" call to action, the comment UI graphic |
+| Comments sheet | bottom half when a viewer opens comments | lower 50% | nothing critical in the last 3 s, keep the keyword visible above y 960 too |
+
+- **Working area:** x 60 to 940, y 220 to 1500. Captions sit at the bottom of it (about y 1300 to 1500), above the caption bar.
+- **Frame-1 title** sits just below the top bar (y 240 to 520), so it is also inside the 4:5 crop the profile grid shows.
+- **Check every reel** with a transparent safe-zone overlay PNG on top of the export before posting. Anything important under a dead area gets moved, not shrunk.
+
+## Visuals
+
+| Rule | Why |
+|---|---|
+| **Something moves in every frame. Text stays still.** | A still frame loses the scroll. Moving text is hard to read. |
+| **Explain with real UI and visuals, not labels. One short label per beat at most.** | Same as section 5: real material over graphics. |
+| **Real brand logos for partners and platforms, never typed names.** | Logos read in a fraction of a second. Typed names look cheap. |
+| **A visual change every 1 to 3 s.** *(tentative)* | Long-form pacing (6 to 10 s) is too slow for a reel. |
+| **UI zooms 1.8 to 2.4×, highlight exactly what the voiceover names.** | Text has to be readable on a phone. Same rule as `tutorial-mode.md`. |
+| **Numbered badges for the steps (1, 2, 3).** | The numbered payoff is part of the proven format (Pozy step counter). |
+| **Graphics follow the Dolly brand guideline.** | One world for the whole series. |
+
+## Captions
+
+| Rule | Why |
+|---|---|
+| **Captions always on, except where a graphic already shows the same words.** | Most reels are watched muted. Doubled words look broken. |
+| **The keyword always in quotes: "DOLLY".** | Tells the viewer exactly what to comment. |
+| **Fix product names before captions go live** (Claude, Dolly). | Same as section 3. |
+
+## Sound
+
+| Rule | Why |
+|---|---|
+| **Ready-made realistic voiceover.** No voice cloning. | Decision for this series. Move to a local open-source voice only if the series proves out. |
+| **Lo-fi music under the voice.** Level set by ear on a preview. *(tentative: the −41 LUFS body level is likely too quiet for a reel)* | The model reels use voiceover plus lo-fi music. |
+| **Sound effects match the material: light clicks, ticks, swishes. No bass thumps.** | Same family as section 1 detail sounds. Thumps were rejected. |
+| **Layered tick ripple for icons appearing** (for example 8 platform logos lighting up). | Section 1 layered design, which got "amazing". |
+| **Export normalised to −14 LUFS.** | Same target as long-form. |
+
+## Copy
+
+| Rule | Why |
+|---|---|
+| **Plain and direct. State the capability and move on.** No quips, no metaphors, no "no more X", no em dashes. | His voice for this series. |
+| **Never claim a feature works until a real run is recorded.** No "I tested it" line before that. | Honesty. The "I'm building a connector" reels also flopped (about 150 plays). |
+
+## Skip on reels
+Section map, join check, filler and pause pass (generated voice has no fillers), face layouts, punch-ins, behind-the-speaker graphics, chapter cards, the Deep Urban intro track.
+
+# Both formats
+
+## Working with him
 - He dictates by voice: ask in plain prose, not multiple-choice prompts.
-- Say "intro", not "hook".
+- Say "intro", not "hook", on long-form. On reels the brief says "hook" for the first 3 s.
 - Timestamps he sends are exact; find the cause at frame level before fixing.
 - He edits in Borumi himself between sessions. Re-read the live timeline every session, keep his edits, and only flag big deletions.
 - After each section, run the reviewer-agent pass before showing him, and send short clips for anything he has to hear.

@@ -1,6 +1,6 @@
 ---
 name: borumi-video-editor
-description: Use when editing a talking-head, informational or screen-share tutorial YouTube video in the Borumi desktop app through the Borumi MCP tools (mcp__borumi__*). Covers the section map, trimming silences and false starts, the join check on every content cut, the filler and pause pass, auditing every cut on the waveform, face/screen layouts for screen shares, zooms and highlights on what the speaker names, placing B-roll and full-screen cutaways, placing motion-graphic clips from a manifest (made by the motion-graphics skill), graphics behind the speaker, chapter cards, sound effects, slow and punch-in zooms, music beds, captions and transcript fixes, covering glitches and burned-in text, a reviewer-agent pass, export and loudness. Triggers on "edit in Borumi", "edit my video", "trim silences", "cut the false starts", "cut the fillers", "place the B-roll", "place the motion graphics", "manifest is ready", "add zooms", "add sound effects", "add music", "add captions", "export the video", or any Borumi project work.
+description: Use when editing a talking-head, informational or screen-share tutorial YouTube video, or a vertical short-form reel or short (Instagram Reels, YouTube Shorts, TikTok), in the Borumi desktop app through the Borumi MCP tools (mcp__borumi__*). Covers the section map, trimming silences and false starts, the join check on every content cut, the filler and pause pass, auditing every cut on the waveform, face/screen layouts for screen shares, zooms and highlights on what the speaker names, placing B-roll and full-screen cutaways, placing motion-graphic clips from a manifest (made by the motion-graphics skill), graphics behind the speaker, chapter cards, sound effects, slow and punch-in zooms, music beds, captions and transcript fixes, covering glitches and burned-in text, a reviewer-agent pass, export and loudness. Triggers on "edit in Borumi", "edit my video", "trim silences", "cut the false starts", "cut the fillers", "place the B-roll", "place the motion graphics", "manifest is ready", "add zooms", "add sound effects", "add music", "add captions", "export the video", "edit this reel", "make a short", or any Borumi project work.
 ---
 
 # Editing videos in Borumi
@@ -30,7 +30,7 @@ Project IDs and media IDs differ per project. Always look them up with `list_ope
 1. Call `get_guides` (once per MCP connection, one guide at a time). Borumi's guides define tool semantics and change between versions. Fetch the `exporting` guide before any export.
 2. Read `references/borumi-learnings.md`: tool mechanics and gotchas already learned the hard way. **§13 (what ripples on a trim) is mandatory before any cut.**
 3. Read `references/edit-style.md`: pacing, zoom spec, rotation rules.
-4. Read `references/taste-rules.md`: the creator's taste profile. When a taste rule and a shot list disagree, the taste rule wins.
+4. Read `references/taste-rules.md`: the creator's taste profile. It has a **long-form** part (YouTube videos) and a **short-form** part (reels and shorts). Use the part that matches the project. When a taste rule and a shot list disagree, the taste rule wins.
 5. Check `<SFX_LIBRARY>/README.md` for sound files, levels and peak offsets.
 6. Re-read the timeline at the start of every session and every transaction. The creator may have edited in the app since your last commit (`base_commit_id` or `duration_ms` changed). Keep their edits; only flag big deletions.
 
@@ -56,7 +56,21 @@ Project IDs and media IDs differ per project. Always look them up with `list_ope
 | `+OVL` | small tag, badge, ring or highlight on top | here |
 | SFX / music | sound | here (last stages) |
 
+## Long-form or short-form
+
+Decide which one the project is before the first edit, and ask if it is not clear.
+
+| | Long-form | Short-form |
+|---|---|---|
+| What | YouTube video, 16:9, minutes long | Reel or short, 9:16 (1080×1920), under about 60 s |
+| Taste rules | long-form part of `taste-rules.md` | short-form part of `taste-rules.md`, including the safe zone |
+| Order of work | the full list below | skip the section map, join check, filler pass, face layouts, punch-ins and chapter cards when the voice is a voiceover. Keep layouts (split screen), B-roll, motion graphics, screen zooms and highlights, SFX, music, captions, review pass and export |
+| Pacing | `edit-style.md` | a visual change every 1 to 3 s |
+| Export | `best`, then −14 LUFS | vertical 1080×1920, then −14 LUFS. Check it against the safe zone before posting |
+
 ## Order of work
+
+This is the long-form order. For short-form, follow the table above.
 
 Run the intro (first ~60 s) through every stage first as a pilot, then go section by section. Commit in sensible chunks (one section or stage at a time) so the creator can review.
 
